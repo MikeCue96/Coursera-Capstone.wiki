@@ -13,3 +13,22 @@ Joe and Anna are two entrepreneurs who are looking into opening a new restaurant
 ![](https://searchengineland.com/figz/wp-content/seloads/2014/07/foursquare-name-logo-ss-1920-800x450.jpg)
 
 Data used for this project comes from Foursquare's API. Among other uses, this database is capable of providing a list of businesses near a given location and categorizing each business based on the service it provides. For this project, restaurants near University of Toronto will be extracted and used to determine what type of restaurant would be best for Joe and Anna to open, based on the level of competition.
+
+
+### Methodology  
+
+_Discuss and describe any exploratory data analysis that you did, any inferential statistical testing that you performed, and what machine learnings were used and why._
+
+
+### Results
+
+_Discuss the results._
+
+
+### Discussion
+
+_Discuss any observations you noted and any recommendations you can make based on the results._
+
+### Conclusion
+
+_Conclude the report._
