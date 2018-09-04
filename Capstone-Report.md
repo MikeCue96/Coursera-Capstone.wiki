@@ -6,6 +6,8 @@ _September 4, 2018_
 ![](https://www.theglobeandmail.com/ece-images/2ab/news/toronto/article37536943.ece/BINARY/image.jpg)  
 
 ### Introduction/Business Problem
-Joe and Anna are two entrepreneurs who are looking into opening a new restaurant in Toronto
+Joe and Anna are two entrepreneurs who are looking into opening a new restaurant in Toronto. They would like the restaurant to be aimed at university students since they want to provide a fun environment for the youth
 
-### Data 
+### Data  
+
+Data used for this project comes from Foursquare's API. This database provides a list of businesses near a given location and categorizes each business based on the service it provides. For this project, restaurants near University of Toronto will be extracted and used to determine what type of restaurant would be best for Joe and Anna to open, based on the level of competition.
