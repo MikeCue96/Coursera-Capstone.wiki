@@ -17,18 +17,16 @@ Data used for this project comes from Foursquare's API. Among other uses, this d
 
 ### Methodology  
 
-_Discuss and describe any exploratory data analysis that you did, any inferential statistical testing that you performed, and what machine learnings were used and why._
-
+In order to help Joe and Anna solve their problem, I embarked in a journey of exploratory analysis. Using Foursquare's API, I surveyed the area surrounding University of Toronto, where Joe and Anna would open their new restaurant. Since they already had three options for the cuisine of their new establishment, I explored the area to find similar places. Utilizing Folium's capabilities on Jupyter Notebooks, I mapped Italian, Mexican, and Chinese restaurants, taking note on the number of establishments of each type, and then retrieving data on the ratings of such establishments. I also used Pandas to build dataframes that made numerical analysis possible, such as calculating average ratings per restaurant type in a radius of 800 meters from University of Toronto's campus. This I did in order to help answer Joe and Anna's questions about which cuisine they should choose their restaurant to be based on competition levels.
 
 ### Results
 
-_Discuss the results._
-
+The study had two main types of results. First, it provided information on the number of direct competitors of each restaurant type (Italian, Mexican, and Chinese) in the area. The number of Chinese restaurants (10) was higher than the number of Italian and Mexican restaurants combined (7) - all in the same area with radius of 800 meters. Secondly, having discarded Chinese food as a viable option for Joe and Anna (given the number of competitors), the study provided information on the average ratings for Italian and Mexican restaurants, which were calculated to be 5.5 and 7.4, respectively.
 
 ### Discussion
 
-_Discuss any observations you noted and any recommendations you can make based on the results._
-
+We know from Joe and Anna that they would like to open a new restaurant that serves either Italian, Mexican, or Chinese food. They said they would make a final decision based on the competition levels among each type of restaurant in the area nearby University of Toronto (the lower the competition level, the better the prospect). In this study, I found that the lowest competition level in an area with radius = 800m surrounding UoT's campus belongs to restaurants serving Italian dishes. For this reason, I recommend that Joe and Anna decide on Italian cuisine as the best option for their new establishment.
+ 
 ### Conclusion
 
-_Conclude the report._
+Joe and Anna have an important problem to solve: choosing the kind of food they would serve in their soon-to-open restaurant. A thorough study shows that the highest level of competition, in terms of number of restaurants, falls in Chinese cuisine - by a clear margin. Thus, Joe and Anna will further consider only two types of cuisine for their new restaurant: Italian and Mexican. Given these new options, it must be noted that Italian restaurants are more numerous than Mexican restaurants in the given area, but just slightly. Thus, it is important that Joe and Anna also consider the average quality of the two types of restaurants (as measured by reviews) before making a decision about what foods their new restaurant will serve. The study shows that Mexican restaurants already have good ratings given by customers (7.4 in average), while Italian restaurants' average rating is 5.5. What this means is that it will be more difficult to compete with Mexican restaurants than with Italian ones. For such reasons, Joe and Anna will most likely open a new Italian restaurant.
