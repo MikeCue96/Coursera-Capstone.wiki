@@ -6,7 +6,7 @@ _September 4, 2018_
 ![](https://www.theglobeandmail.com/ece-images/2ab/news/toronto/article37536943.ece/BINARY/image.jpg)  
 
 ### Introduction/Business Problem
-Joe and Anna are two entrepreneurs who are looking into opening a new restaurant in Toronto. They would like the restaurant to be aimed at university students since they want to provide a fun environment for the youth. They already have the location of their new restaurant - just one block away from campus. However, they have not decided on what type of foods the new restaurant would serve (Italian, Chinese, or Mexican). They would prefer to enter business with as few direct competitors as possible. So they need a data scientist to help them determine what their best option is.
+Joe and Anna are two entrepreneurs who are looking into opening a new restaurant in Toronto. They would like the restaurant to be aimed at university students since they want to provide a fun environment for the youth. They already have the location of their new restaurant - just one block away from campus. However, they have not decided on what type of foods the new restaurant would serve. They have three options: Italian, Chinese, or Mexican. After executing a market study, they have discovered all three types of cuisine are equally demanded by young people in the area and, thus, Joe and Anna will have to rely on other factors to make a final decision. They would prefer to enter business with as few direct competitors as possible. So they need a data scientist to help them determine what their best option is.
 
 ### Data  
 
